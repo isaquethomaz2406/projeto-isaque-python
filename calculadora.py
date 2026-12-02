@@ -125,7 +125,7 @@ b_backspace = a.CTkButton(
     hover_color="#e5e5e5",
     font=("Ivy", 13, "bold"),
 )
-b_backspace.place(x=125, y=10)
+b_backspace.place(x=130, y=10)
 
 b_2 = a.CTkButton(
     frame_botoes,
